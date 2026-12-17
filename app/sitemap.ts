@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const routes = [
     '',
+    '/lamina',
     '/studios',
     '/studios/index.html',
     '/studios/contact.html',
@@ -20,17 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routeEntries: MetadataRoute.Sitemap = routes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified,
-    changeFrequency: (route === '' || route === '/studios' || route === '/studios/index.html') ? 'weekly' : 'monthly',
-    priority: route === '' ? 1.0 : (route.startsWith('/studios') ? 0.9 : 0.8),
+    changeFrequency:
+      route === '' || route === '/lamina' || route === '/studios' || route === '/studios/index.html'
+        ? 'weekly'
+        : 'monthly',
+    priority: route === '' ? 1.0 : route === '/lamina' || route.startsWith('/studios') ? 0.9 : 0.8,
   }));
 
-  return [
-    ...routeEntries,
-    {
-      url: 'https://lamina.noxusdynamics.com/',
-      lastModified,
-      changeFrequency: 'weekly',
-      priority: 0.9,
-    },
-  ];
+  return routeEntries;
 }
