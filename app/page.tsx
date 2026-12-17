@@ -28,7 +28,7 @@ export default function Page() {
       {/* Website Schema */}
       <JsonLd data={websiteSchema} />
       {/* Service Schemas */}
-      <JsonLd data={serviceSchema('Robotic Cultivation', 'Automated planting and harvesting systems. We deploy precision robotics to optimize yield cycles and ensure consistent microgreens production.', `${baseUrl}/#services`)} />
+      <JsonLd data={serviceSchema('Robotic Cultivation', 'Automated climate, lighting, and sub-irrigation control systems engineered for consistent microgreens cultivation.', `${baseUrl}/#services`)} />
       <JsonLd data={serviceSchema('Climate Control AI', 'Environments engineered for growth. We deploy sensor arrays to automatically adjust lighting, humidity, and nutrients for optimal plant health.', `${baseUrl}/#services`)} />
       <JsonLd data={serviceSchema('Growth Analytics', 'Surgical crop analysis. We isolate growth bottlenecks, nutrient deficiencies, and environmental fluctuations that throttle farm output.', `${baseUrl}/#services`)} />
       {/* Contact Schema */}

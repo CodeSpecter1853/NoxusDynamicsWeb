@@ -21,7 +21,7 @@ export const organizationSchema = {
     addressCountry: 'IN',
   },
   description: "A next-generation robotics innovation lab specializing in agritech and autonomous systems.",
-  foundingDate: '2024',
+  foundingDate: '2025-11-20',
 };
 
 // Website schema

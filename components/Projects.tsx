@@ -46,17 +46,17 @@ export function Projects() {
 
               {/* Description */}
               <p className="font-body-terminal text-[13px] text-[#1a1c1c]/60 leading-relaxed mb-6 flex-grow">
-                An autonomous modular rig engineered for high-precision canopy management and soil monitoring.
+                An autonomous modular rig engineered for climate, light and irrigation control for microgreens.
               </p>
 
               {/* CTA */}
-              <button
-                onClick={scrollToContact}
+              <a
+                href="/lamina"
                 className="bg-[#1a1c1c] text-white px-5 py-3 font-mono-terminal text-[10px] tracking-widest uppercase hover:bg-[#e2241f] transition-colors flex items-center justify-between gap-3 cursor-pointer w-full"
               >
-                <span>[ Get Notified ]</span>
+                <span>[ Explore LAMINA ]</span>
                 <ArrowUpRight className="w-3.5 h-3.5 stroke-[3]" aria-hidden="true" />
-              </button>
+              </a>
             </div>
           </div>
 
@@ -126,16 +126,16 @@ export function Projects() {
                 
                 {/* Description */}
                 <p className="text-sm sm:text-base opacity-70 leading-relaxed font-medium mb-10 sm:mb-12 flex-grow max-w-md">
-                  An autonomous modular rig engineered for high-precision canopy management and soil monitoring.
+                  An autonomous modular rig engineered for climate, light and irrigation control for microgreens.
                 </p>
                 
                 {/* Footer/CTA */}
-                <button
-                  onClick={scrollToContact}
+                <a
+                  href="/lamina"
                   className="bg-[#1a1c1c] text-white px-6 sm:px-8 py-3 sm:py-4 font-bold tracking-widest text-xs sm:text-sm hover:bg-[#e2241f] transition-colors uppercase flex items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full mt-auto min-h-[44px]"
                 >
-                  <span>[ Get Notified ]</span> <ArrowUpRight className="w-4 h-4 stroke-[3]" aria-hidden="true" />
-                </button>
+                  <span>[ Explore LAMINA ]</span> <ArrowUpRight className="w-4 h-4 stroke-[3]" aria-hidden="true" />
+                </a>
               </div>
             </div>
 
