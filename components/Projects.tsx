@@ -51,7 +51,7 @@ export function Projects() {
 
               {/* CTA */}
               <a
-                href="https://lamina.noxusdynamics.com"
+                href="/lamina"
                 className="bg-[#1a1c1c] text-white px-5 py-3 font-mono-terminal text-[10px] tracking-widest uppercase hover:bg-[#e2241f] transition-colors flex items-center justify-between gap-3 cursor-pointer w-full"
               >
                 <span>[ Explore LAMINA ]</span>
@@ -131,7 +131,7 @@ export function Projects() {
                 
                 {/* Footer/CTA */}
                 <a
-                  href="https://lamina.noxusdynamics.com"
+                  href="/lamina"
                   className="bg-[#1a1c1c] text-white px-6 sm:px-8 py-3 sm:py-4 font-bold tracking-widest text-xs sm:text-sm hover:bg-[#e2241f] transition-colors uppercase flex items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full mt-auto min-h-[44px]"
                 >
                   <span>[ Explore LAMINA ]</span> <ArrowUpRight className="w-4 h-4 stroke-[3]" aria-hidden="true" />
