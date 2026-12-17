@@ -23,7 +23,7 @@ const mobileCapabilities: MobileCapability[] = [
     code: "01.ACTV",
     icon: "agriculture",
     title: "[ Robotic Cultivation ]",
-    description: "Autonomous terrain navigation and precision soil management systems deployed at scale.",
+    description: "Autonomous cultivation systems and controlled-environment modules in active development.",
   },
   {
     code: "02.STBY",
@@ -50,8 +50,8 @@ export function Services() {
       number: "01",
       icon: GitMerge,
       title: "Robotic<br/>Cultivation",
-      description: "Automated planting and harvesting systems. We deploy precision robotics to optimize yield cycles and ensure consistent microgreens production.",
-      features: ["Seed Sowing Bots", "Autonomous Harvesting", "Yield Optimization"],
+      description: "Automated climate, lighting, and sub-irrigation control systems engineered for consistent microgreens cultivation.",
+      features: ["Climate Control", "Programmable Lighting", "Sub-Irrigation"],
     },
     {
       number: "02",

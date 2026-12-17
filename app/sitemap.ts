@@ -14,14 +14,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/terms-of-service',
     '/#projects',
     '/#services',
-    '/#metrics',
     '/#contact',
   ];
 
-  return routes.map((route) => ({
+  const routeEntries: MetadataRoute.Sitemap = routes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified,
     changeFrequency: (route === '' || route === '/studios' || route === '/studios/index.html') ? 'weekly' : 'monthly',
     priority: route === '' ? 1.0 : (route.startsWith('/studios') ? 0.9 : 0.8),
   }));
+
+  return [
+    ...routeEntries,
+    {
+      url: 'https://lamina.noxusdynamics.com/',
+      lastModified,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+  ];
 }

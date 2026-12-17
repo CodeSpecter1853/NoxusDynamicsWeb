@@ -98,6 +98,27 @@ export function proxy(request: NextRequest) {
       url.pathname = `/studios${url.pathname}`;
       response = NextResponse.rewrite(url);
     }
+  } else if (hostname === 'lamina.noxusdynamics.com' || hostname.startsWith('lamina.')) {
+    // Map lamina.* root path '/' to '/lamina' without rewriting /api, /_next, or static files
+    const isSystemOrStatic =
+      url.pathname.startsWith('/api/') ||
+      url.pathname.startsWith('/_next/') ||
+      /\.[a-zA-Z0-9]+$/.test(url.pathname);
+
+    if (!isSystemOrStatic && url.pathname === '/') {
+      url.pathname = '/lamina';
+      response = NextResponse.rewrite(url);
+    }
+  } else if (
+    process.env.NODE_ENV === 'production' &&
+    !hostname.startsWith('localhost') &&
+    !hostname.startsWith('127.0.0.1') &&
+    (url.pathname === '/lamina' || url.pathname.startsWith('/lamina/'))
+  ) {
+    // Redirect main-domain /lamina to lamina.noxusdynamics.com in production
+    const targetPath = url.pathname === '/lamina' ? '/' : url.pathname.replace(/^\/lamina/, '');
+    const redirectUrl = new URL(`https://lamina.noxusdynamics.com${targetPath}${url.search}`);
+    response = NextResponse.redirect(redirectUrl, 308);
   }
 
   const ip = getClientIP(request);

@@ -437,7 +437,7 @@
     .timeline-track {
       position: relative;
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 28px;
     }
 
@@ -490,10 +490,6 @@
     }
 
     .week-card:nth-child(3) .week-ring {
-      border-color: var(--gold);
-    }
-
-    .week-card:nth-child(4) .week-ring {
       border-color: var(--cedar-green-soft);
       background: var(--cedar-green);
       color: var(--cream);
@@ -831,9 +827,9 @@
           <span
             style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--cedar-green); flex-shrink: 0;"></span>
           <marquee behavior="scroll" direction="left" scrollamount="4" style="margin: 0; padding: 0;">Next batch starts
-            on Aug 10th - Limited slots available - Register now to confirm your admission!</marquee>
+            on December 30th, 2026 - Limited slots available - Register now to confirm your admission!</marquee>
         </div>
-        <h1>Four weeks to a model that <em>actually ships.</em></h1>
+        <h1>Three weeks to a model that <em>actually ships.</em></h1>
         <p class="lede">Cedar Initiative by NoxusDynamics gives students hands-on mentorship from collecting available
           data to training a real AI model, deployed against a real problem in the agriculture sector.</p>
         <div class="hero-actions">
@@ -860,8 +856,8 @@
 
   <div class="strip">
     <div class="wrap">
-      <div class="stat"><b>4</b><span>WEEKS FOR TRAINING</span></div>
-      <div class="stat"><b>15</b><span>PROJECT TOPICS IN THE BANK</span></div>
+      <div class="stat"><b>3</b><span>WEEKS FOR TRAINING</span></div>
+      <div class="stat"><b>20</b><span>PROJECT TOPICS IN THE BANK</span></div>
       <div class="stat"><b>1</b><span>SECTOR OF FOCUS:AGRICULTURE</span></div>
     </div>
   </div>
@@ -891,7 +887,7 @@
             <path d="M19 23v11M13 34h12" stroke="#8B5A3C" stroke-width="1.4" />
           </svg>
           <h3>Team-Based Delivery</h3>
-          <p>Work as a team of 4 to submit one cohesive project report, ensuring every member contributes actively to
+          <p>Work as a team of 3 to submit one cohesive project report, ensuring every member contributes actively to
             the presentations.</p>
         </div>
         <div class="method-card">
@@ -953,31 +949,25 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Modules</span>
-        <h2>The Four weeks</h2>
+        <h2>The Three weeks</h2>
       </div>
       <div class="timeline-track">
         <div class="week-card">
           <div class="week-ring">01</div>
-          <h3>Team Allotment &amp; Data Gathering</h3>
-          <p>Mentor allots teams of 4 with an assigned Lead. Teams set up their workspace and collect available
-            datasets.</p>
+          <h3>Team Allocation, Training Sessions &amp; Data Gathering</h3>
+          <p>Mentor allots teams of 3 with an assigned Lead. Teams complete initial training sessions, set up their
+            workspace, and gather available datasets.</p>
         </div>
         <div class="week-card">
           <div class="week-ring">02</div>
-          <h3>AI Model Training</h3>
-          <p>Design and train a real AI model on the allotted agricultural problem statement.</p>
+          <h3>Model Training &amp; Optimization</h3>
+          <p>Design, train, and optimize a real AI model on the allotted agricultural problem statement with weekly
+            mentor review and course correction.</p>
         </div>
         <div class="week-card">
           <div class="week-ring">03</div>
-          <h3>Optimization &amp; Review</h3>
-          <p>Conduct the weekly team presentation to review choices, optimize the model, and clear doubts with the
-            mentor.</p>
-        </div>
-        <div class="week-card">
-          <div class="week-ring">04</div>
           <h3>Final Presentation &amp; Report</h3>
-          <p>Deliver the final team presentation and submit a single, collaborative project report for certification.
-          </p>
+          <p>Deliver the final team presentation and submit a single, collaborative project report for certification.</p>
         </div>
       </div>
     </div>
@@ -988,104 +978,146 @@
       <div class="section-head">
         <h2>Problem Bank</h2>
       </div>
-      <div class="project-filters" role="group" aria-label="Filter projects by category">
-        <button class="filter-btn active" data-filter="All">All</button>
-        <button class="filter-btn" data-filter="Deep Learning">Deep Learning</button>
-        <button class="filter-btn" data-filter="Data Science">Data Science</button>
-        <button class="filter-btn" data-filter="Hybrid">Hybrid</button>
-      </div>
-      <span class="project-count" id="project-count">Showing 15 of 15 projects</span>
+      <span class="project-count" id="project-count">Showing 20 projects</span>
       <div class="project-grid" id="project-grid">
         <div class="project-card" data-cat="Deep Learning">
           <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
               class="diff-badge">Beginner</span></div>
-          <h3>Mango Ripeness Classifier</h3>
-          <p>Binary classification (Ripened vs. Unripened) using skin color analysis for local orchards.</p>
-        </div>
-        <div class="project-card" data-cat="Data Science">
-          <div class="project-card-top"><span class="cat-tag" data-cat="Data Science">Data Science</span><span
-              class="diff-badge">Beginner</span></div>
-          <h3>Coconut Maturity Detection</h3>
-          <p>Predicting 'Mature' vs. 'Tender' status based on weight and color metrics for the coconut oil industry.</p>
+          <h3>Black Pepper Leaf Disease Classifier</h3>
+          <p>A beginner-friendly computer vision project that classifies healthy black pepper leaves against common
+            infections like quick wilt (foot rot) and pollu disease.</p>
         </div>
         <div class="project-card" data-cat="Deep Learning">
           <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
               class="diff-badge">Beginner</span></div>
-          <h3>Banana Leaf Disease Identification</h3>
-          <p>Detecting Sigatoka disease in Nendran banana varieties using leaf image classification.</p>
+          <h3>Apple Leaf Disease Detector</h3>
+          <p>A transfer-learning image classification model that distinguishes healthy apple leaves from cedar apple rust,
+            apple scab, and black rot.</p>
+        </div>
+        <div class="project-card" data-cat="Deep Learning">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Coffee Bean Roast and Quality Grader</h3>
+          <p>An image classification model that grades coffee beans across unroasted green and multiple roast levels to
+            assist quality control.</p>
+        </div>
+        <div class="project-card" data-cat="Deep Learning">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Cashew Leaf Health and Disease Classifier</h3>
+          <p>A CNN image classifier trained on cashew leaf images to separate healthy leaves from anthracnose, gummosis,
+            leaf miner, and red rust.</p>
+        </div>
+        <div class="project-card" data-cat="Deep Learning">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Tea Leaf Sickness and Blight Classifier</h3>
+          <p>A multi-class deep learning classifier that identifies seven common tea leaf diseases (including red leaf
+            spot, algal spot, and gray blight) versus healthy leaves.</p>
+        </div>
+        <div class="project-card" data-cat="Deep Learning">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Citrus Leaf Disease Identifier</h3>
+          <p>A lightweight CNN classifier that distinguishes healthy citrus leaves from leaves affected by black spot,
+            canker, greening, and melanose.</p>
+        </div>
+        <div class="project-card" data-cat="Deep Learning">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Multi-Class Agricultural Pest Identifier</h3>
+          <p>A 12-class computer vision model that classifies common field pests (aphids, armyworms, beetles,
+            grasshoppers, weevils, etc.) from photos.</p>
+        </div>
+        <div class="project-card" data-cat="Deep Learning">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Honeybee Colony Health and Mite Detector</h3>
+          <p>An image classification project that monitors honeybee images to support apiculture health tracking.</p>
+        </div>
+        <div class="project-card" data-cat="Data Science">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Data Science">Data Science</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Cattle Lumpy Skin Disease Screening Model</h3>
+          <p>A binary machine learning classifier that predicts lumpy skin disease risk in cattle using meteorological
+            and geospatial features.</p>
+        </div>
+        <div class="project-card" data-cat="Deep Learning">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Cotton Leaf Disease Classifier</h3>
+          <p>A computer vision model that classifies healthy cotton leaves against bacterial blight, powdery mildew,
+            target spot, and pest damage.</p>
+        </div>
+        <div class="project-card" data-cat="Data Science">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Data Science">Data Science</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Soil NPK Fertilizer Type Recommender</h3>
+          <p>A multi-class tabular ML model that recommends the right fertilizer (Urea, DAP, 14-35-14, etc.) from soil
+            NPK levels, moisture, soil type, and crop type.</p>
+        </div>
+        <div class="project-card" data-cat="Data Science">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Data Science">Data Science</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Indian Mandi Crop Price Forecaster</h3>
+          <p>A time-series and tabular regression model that forecasts modal wholesale market prices for staples (onion,
+            tomato, potato, wheat, rice) across Indian mandis.</p>
         </div>
         <div class="project-card" data-cat="Hybrid">
           <div class="project-card-top"><span class="cat-tag" data-cat="Hybrid">Hybrid</span><span
               class="diff-badge">Beginner</span></div>
-          <h3>Soil Type Classification</h3>
-          <p>Classifying soil suitability for specific agricultural crops based on visual texture or pH/moisture data.
-          </p>
-        </div>
-        <div class="project-card" data-cat="Deep Learning">
-          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
-              class="diff-badge">Beginner</span></div>
-          <h3>Jackfruit Maturity Grading</h3>
-          <p>Determining harvest readiness for jackfruit using external spine density and color.</p>
-        </div>
-        <div class="project-card" data-cat="Deep Learning">
-          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
-              class="diff-badge">Beginner</span></div>
-          <h3>Paddy Blast Disease Detection</h3>
-          <p>Identifying 'Blast' infection in rice crops to protect yields and fields.</p>
-        </div>
-        <div class="project-card" data-cat="Deep Learning">
-          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
-              class="diff-badge">Beginner</span></div>
-          <h3>Automated Weed vs. Crop Detector</h3>
-          <p>Binary identification of crops vs. weeds to assist organic farming initiatives.</p>
-        </div>
-        <div class="project-card" data-cat="Deep Learning">
-          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
-              class="diff-badge">Beginner</span></div>
-          <h3>Fish Freshness Detection</h3>
-          <p>Analyzing gill and eye color to classify fish as 'Fresh' or 'Stale' for local seafood markets.</p>
-        </div>
-        <div class="project-card" data-cat="Deep Learning">
-          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
-              class="diff-badge">Beginner</span></div>
-          <h3>Pineapple Maturity Grader</h3>
-          <p>Sorting pineapples into 'Market Ready' or 'Unripe' specifically for commercial growers.</p>
-        </div>
-        <div class="project-card" data-cat="Deep Learning">
-          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
-              class="diff-badge">Beginner</span></div>
-          <h3>Nutmeg Harvest Readiness</h3>
-          <p>Detecting fruit split in nutmeg to signal optimal harvest timing for backyard growers.</p>
+          <h3>Greenhouse Microclimate Alert Predictor</h3>
+          <p>A time-series and ML model that compares indoor canopy sensors against outside weather to flag unfavorable
+            greenhouse microclimate shifts.</p>
         </div>
         <div class="project-card" data-cat="Data Science">
           <div class="project-card-top"><span class="cat-tag" data-cat="Data Science">Data Science</span><span
               class="diff-badge">Beginner</span></div>
-          <h3>Crop Recommendation System</h3>
-          <p>Predicting the best crop to plant based on Nitrogen-Phosphorous-Potassium (NPK) soil values.</p>
-        </div>
-        <div class="project-card" data-cat="Deep Learning">
-          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
-              class="diff-badge">Beginner</span></div>
-          <h3>Tomato Leaf Disease Identification</h3>
-          <p>Detecting Early Blight vs. Healthy leaves using the standard PlantVillage dataset framework.</p>
+          <h3>Dairy Milk Quality Grader</h3>
+          <p>A tabular ML classifier that grades milk quality (low, medium, high) from pH, temperature, taste, odor,
+            fat, turbidity, and color measurements.</p>
         </div>
         <div class="project-card" data-cat="Data Science">
           <div class="project-card-top"><span class="cat-tag" data-cat="Data Science">Data Science</span><span
               class="diff-badge">Beginner</span></div>
-          <h3>Rainfall Prediction for Planning</h3>
-          <p>Predicting 'Heavy' vs. 'Light' rainfall to help farmers plan harvest and planting cycles.</p>
+          <h3>Agricultural and Potable Water Suitability Classifier</h3>
+          <p>A binary classification model that evaluates water safety from pH, hardness, dissolved solids (TDS),
+            conductivity, organic carbon, and turbidity.</p>
         </div>
         <div class="project-card" data-cat="Deep Learning">
           <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
               class="diff-badge">Beginner</span></div>
-          <h3>Maize Leaf Disease Detection</h3>
-          <p>Identifying common rust infections in maize leaves to support the local fodder crop sector.</p>
+          <h3>Post-Harvest Fruit and Vegetable Spoilage Detector</h3>
+          <p>A computer vision classifier across 14 produce types that separates fresh items from spoiled/rotten produce
+            for cold-storage sorting.</p>
         </div>
-        <div class="project-card" data-cat="Deep Learning">
-          <div class="project-card-top"><span class="cat-tag" data-cat="Deep Learning">Deep Learning</span><span
+        <div class="project-card" data-cat="Data Science">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Data Science">Data Science</span><span
               class="diff-badge">Beginner</span></div>
-          <h3>Potato Late Blight Detection</h3>
-          <p>Monitoring potato health in high-altitude agricultural regions through leaf classification.</p>
+          <h3>District-Level Indian Crop Yield Estimator</h3>
+          <p>A regression model that estimates crop yield per hectare using state, season (Kharif/Rabi), cultivated
+            area, annual rainfall, fertilizer, and pesticide usage.</p>
+        </div>
+        <div class="project-card" data-cat="Data Science">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Data Science">Data Science</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Wheat Seed Variety Geometric Classifier</h3>
+          <p>A fast tabular ML baseline project that classifies three wheat seed varieties using seven kernel geometry
+            attributes (area, perimeter, compactness, kernel length/width).</p>
+        </div>
+        <div class="project-card" data-cat="Hybrid">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Hybrid">Hybrid</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Grain and Rice Variety Classifier</h3>
+          <p>A vision and ML project that classifies five rice varieties (Arborio, Basmati, Ipsala, Jasmine, Karacadag)
+            using grain images and morphological features.</p>
+        </div>
+        <div class="project-card" data-cat="Data Science">
+          <div class="project-card-top"><span class="cat-tag" data-cat="Data Science">Data Science</span><span
+              class="diff-badge">Beginner</span></div>
+          <h3>Pumpkin Seed Morphological Variety Grader</h3>
+          <p>A tabular classification project that distinguishes pumpkin seed varieties from 12 extracted shape and size
+            measurements.</p>
         </div>
       </div>
     </div>
@@ -1102,7 +1134,7 @@
         <div class="guideline-card">
           <h3>Team Allotment &amp; Ecosystem</h3>
           <ul>
-            <li><strong>Allotted Teams:</strong> A team will consist of 4 members directly allotted by the mentor. There
+            <li><strong>Allotted Teams:</strong> A team will consist of 3 members directly allotted by the mentor. There
               is no option to choose your teammates or project.</li>
             <li><strong>Leadership:</strong> A Team Lead is appointed by the mentor based on prior experience.</li>
             <li><strong>Teamwork Value:</strong> This is a unique opportunity to work in a different ecosystem with
@@ -1126,10 +1158,10 @@
           <ul>
             <li><strong>Post-Confirmation Payment:</strong> Register for free today. Payment is only required after
               confirmation and joining the official WhatsApp group.</li>
-            <li><strong>₹150 Registration:</strong> The ₹150 fee covers the standard 1-month duration of the project.
+            <li><strong>₹150 Registration:</strong> The ₹150 fee covers the standard 3-week duration of the project.
             </li>
-            <li><strong>Extension Terms:</strong> If the project goes beyond 1 month, there is a 1-week grace period (no
-              extra fee). If it goes beyond 5 weeks, the whole team must pay ₹150 each.</li>
+            <li><strong>Extension Terms:</strong> If the project goes beyond 3 weeks, there is a 1-week grace period (no
+              extra fee). If it goes beyond 4 weeks, the whole team must pay ₹150 each.</li>
           </ul>
         </div>
 
@@ -1156,13 +1188,10 @@
 
   <section class="closing">
     <div class="wrap">
-      <h2>Do you have a problem worth solving?</h2>
-      <p>If you face or find a real-world agricultural challenge that could be addressed using machine learning, submit
-        your problem statement. Our cohorts will analyze the problem, collect datasets, and train custom AI models to
-        solve it.</p>
+      <h2>Ready to ship your first AI model?</h2>
+      <p>Join the next Cedar Initiative cohort starting December 30th, 2026. Limited slots available.</p>
       <div class="guidelines-cta">
-        <a href="https://forms.gle/kBNg2MxD4VjkdiUNA" target="_blank" class="btn-primary">Submit Your Problem
-          Statement</a>
+        <a href="https://forms.gle/dCYi94tWDUJexxoj9" target="_blank" class="btn-primary">Register Now</a>
       </div>
     </div>
   </section>
@@ -1238,26 +1267,6 @@
       }
 
 
-      // Project bank filter
-      var filterBtns = document.querySelectorAll('.filter-btn');
-      var projectCards = document.querySelectorAll('.project-card');
-      var countEl = document.getElementById('project-count');
-      var total = projectCards.length;
-
-      filterBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          filterBtns.forEach(function (b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          var filter = btn.getAttribute('data-filter');
-          var shown = 0;
-          projectCards.forEach(function (card) {
-            var match = filter === 'All' || card.getAttribute('data-cat') === filter;
-            card.classList.toggle('hidden', !match);
-            if (match) shown++;
-          });
-          countEl.textContent = 'Showing ' + shown + ' of ' + total + ' projects';
-        });
-      });
     })();
   </script>
 
