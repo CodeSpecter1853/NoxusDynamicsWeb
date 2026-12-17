@@ -62,7 +62,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span style={{ color: '#14532d' }}>PROTOTYPE STAGE · PILOT UNITS IN DEVELOPMENT</span>
-          <span>lamina.noxusdynamics.com</span>
+          <span>noxusdynamics.com/lamina</span>
         </div>
       </div>
     ),
