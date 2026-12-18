@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     'Climate, light and irrigation control for commercial kitchens and vertical farms, running on the device. Prototype stage; pilot units in development.',
   alternates: {
-    canonical: 'https://lamina.noxusdynamics.com',
+    canonical: 'https://noxusdynamics.com/lamina',
   },
   openGraph: {
     title: 'LAMINA by NoxusDynamics | Autonomous Modular Microgreen Systems',
     description:
       'Climate, light and irrigation control for commercial kitchens and vertical farms, running on the device.',
-    url: 'https://lamina.noxusdynamics.com',
+    url: 'https://noxusdynamics.com/lamina',
     type: 'website',
   },
 };
@@ -27,7 +27,7 @@ const laminaProductJsonLd = {
   name: 'LAMINA',
   description:
     'Autonomous modular microgreen cultivation system with climate, light and irrigation control running on the device for commercial kitchens and vertical farms.',
-  url: 'https://lamina.noxusdynamics.com',
+  url: 'https://noxusdynamics.com/lamina',
   brand: {
     '@type': 'Brand',
     name: 'NoxusDynamics',
@@ -44,7 +44,7 @@ const laminaProductJsonLd = {
       price: '40000',
       priceCurrency: 'INR',
       availability: 'https://schema.org/PreOrder',
-      url: 'https://lamina.noxusdynamics.com/#models',
+      url: 'https://noxusdynamics.com/lamina#models',
     },
     {
       '@type': 'Offer',
@@ -52,7 +52,7 @@ const laminaProductJsonLd = {
       price: '60000',
       priceCurrency: 'INR',
       availability: 'https://schema.org/PreOrder',
-      url: 'https://lamina.noxusdynamics.com/#models',
+      url: 'https://noxusdynamics.com/lamina#models',
     },
   ],
 };
