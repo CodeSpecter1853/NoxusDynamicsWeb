@@ -39,24 +39,15 @@ export function Projects() {
               </div>
 
               {/* Status Badge */}
-              <div className="flex items-center gap-3 mb-4" aria-hidden="true">
+              <div className="flex items-center gap-3 mb-4">
                 <span className="w-2 h-2 rounded-full bg-[#e2241f] animate-pulse"></span>
-                <span className="font-mono-terminal text-[9px] font-bold tracking-[0.2em] uppercase text-[#e2241f]">Under Development</span>
+                <span className="font-mono-terminal text-[9px] font-bold tracking-[0.2em] uppercase text-[#e2241f]">Temporarily Unavailable</span>
               </div>
 
               {/* Description */}
               <p className="font-body-terminal text-[13px] text-[#1a1c1c]/60 leading-relaxed mb-6 flex-grow">
                 An autonomous modular rig engineered for climate, light and irrigation control for microgreens.
               </p>
-
-              {/* CTA */}
-              <a
-                href="/lamina"
-                className="bg-[#1a1c1c] text-white px-5 py-3 font-mono-terminal text-[10px] tracking-widest uppercase hover:bg-[#e2241f] transition-colors flex items-center justify-between gap-3 cursor-pointer w-full"
-              >
-                <span>[ Explore LAMINA ]</span>
-                <ArrowUpRight className="w-3.5 h-3.5 stroke-[3]" aria-hidden="true" />
-              </a>
             </div>
           </div>
 
@@ -119,23 +110,15 @@ export function Projects() {
                 </div>
                 
                 {/* Status Badge */}
-                <div className="flex items-center gap-3 mb-6" aria-hidden="true">
+                <div className="flex items-center gap-3 mb-6">
                   <span className="w-2 h-2 rounded-full bg-[#e2241f] animate-pulse"></span>
-                  <span className="text-xs font-mono font-bold tracking-[0.2em] uppercase text-[#e2241f]">Under Development</span>
+                  <span className="text-xs font-mono font-bold tracking-[0.2em] uppercase text-[#e2241f]">Temporarily Unavailable</span>
                 </div>
                 
                 {/* Description */}
                 <p className="text-sm sm:text-base opacity-70 leading-relaxed font-medium mb-10 sm:mb-12 flex-grow max-w-md">
                   An autonomous modular rig engineered for climate, light and irrigation control for microgreens.
                 </p>
-                
-                {/* Footer/CTA */}
-                <a
-                  href="/lamina"
-                  className="bg-[#1a1c1c] text-white px-6 sm:px-8 py-3 sm:py-4 font-bold tracking-widest text-xs sm:text-sm hover:bg-[#e2241f] transition-colors uppercase flex items-center justify-between gap-3 sm:gap-4 cursor-pointer w-full mt-auto min-h-[44px]"
-                >
-                  <span>[ Explore LAMINA ]</span> <ArrowUpRight className="w-4 h-4 stroke-[3]" aria-hidden="true" />
-                </a>
               </div>
             </div>
 

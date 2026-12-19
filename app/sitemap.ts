@@ -6,7 +6,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const routes = [
     '',
-    '/lamina',
     '/studios',
     '/studios/index.html',
     '/studios/contact.html',
@@ -22,10 +21,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified,
     changeFrequency:
-      route === '' || route === '/lamina' || route === '/studios' || route === '/studios/index.html'
+      route === '' || route === '/studios' || route === '/studios/index.html'
         ? 'weekly'
         : 'monthly',
-    priority: route === '' ? 1.0 : route === '/lamina' || route.startsWith('/studios') ? 0.9 : 0.8,
+    priority: route === '' ? 1.0 : route.startsWith('/studios') ? 0.9 : 0.8,
   }));
 
   return routeEntries;
